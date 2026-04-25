@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gül Aruyı</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  background:#fff7fa;
+  font-family:'Poppins',sans-serif;
+  color:#333;
+}
+
+header{
+  background:linear-gradient(90deg,#FFCADC,#ff9fbc);
+  color:white;
+  padding:20px;
+  text-align:center;
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+
+.logo{
+  font-family:'Playfair Display',serif;
+  font-size:36px;
+  font-weight:700;
+}
+
+nav{
+  margin-top:12px;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+nav button{
+  background:white;
+  border:none;
+  padding:10px 14px;
+  border-radius:999px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+/* SECTIONS */
+.container{padding:25px;}
+
+h2{
+  font-family:'Playfair Display',serif;
+  color:#d63384;
+}
+
+/* PRODUCTS */
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:white;
+  padding:12px;
+  border-radius:15px;
+  text-align:center;
+  box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:12px;
+}
+
+.buy{
+  background:#FFCADC;
+  color:white;
+  border:none;
+  padding:10px;
+  border-radius:10px;
+  cursor:pointer;
+  margin-top:8px;
+}
+
+footer{
+  text-align:center;
+  padding:15px;
+  background:#FFCADC;
+  color:white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🌸 HEADER -->
+<header>
+  <div class="logo">Gül Aruyı</div>
+
+<nav>
+  <button onclick="window.location.href='index.html'">Басты бет</button>
+  <button onclick="window.location.href='catalog.html'">Каталог</button>
+  <button onclick="window.location.href='about.html'">Біз туралы</button>
+  <button onclick="window.location.href='contact.html'">Мекен жай</button>
+  <button onclick="window.location.href='cart.html'">Себет</button>
+  <button onclick="window.location.href='payment.html'">Төлем</button>
+</nav>
+</header>
+
+<!-- 🌷 CATALOG -->
+<div id="catalog" class="container">
+  <h2>Аралас гүл шоқтары</h2>
+
+  <div class="products">
+
+    <div class="card">
+  <img src="https://images.unsplash.com/photo-1581941445964-cf33b7328966?w=800" alt="Роза букет">
+  <p>🌹 Роза букет</p>
+  <p>5000 тг</p>
+  <button class="buy">🛒 Себет</button>
+</div>
+
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1647157201967-4f7520cab994?w=800" alt="Сары раушан">
+
+  <p>🌼 Күн нұры раушаны</p>
+  <p>5500 тг</p>
+
+  <button class="buy">🛒 Себет</button>
+</div>
+
+    <div class="card">
+      <img src="https://plus.unsplash.com/premium_photo-1661308210204-de42793d0f7a?w=800">
+      <p>Аралас букет</p>
+      <p>7000 тг</p>
+      <button class="buy">🛒 Себет</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1593501712755-a488ed71e96b?w=800">
+      <p>Премиум букет</p>
+      <p>7000 тг</p>
+      <button class="buy">🛒 Себет</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1667010723263-8ad9a8f5f6c6?w=800">
+      <p>Жазғы букет</p>
+      <p>5200 тг</p>
+      <button class="buy">🛒 Себет</button>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  🌸 Gül Aruyı
+</footer>
+
+<script>
+function scrollToSection(id){
+  document.getElementById(id).scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
